@@ -1,0 +1,8 @@
+{
+  "appId": "ru.mutter.app",
+  "appName": "mutter",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
